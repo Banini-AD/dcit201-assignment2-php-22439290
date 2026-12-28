@@ -68,6 +68,15 @@ Parent of ElectronicItem: Product
 
 ### Question 3 (Polymorphism)
 
+```text
+Method: MTN Mobile Money (0244123456) | Amount: GHS 200.00 | Fee: GHS 2.00 | Total: GHS 202.00
+Method: Card ending in 4444 | Amount: GHS 200.00 | Fee: GHS 5.00 | Total: GHS 205.00
+Method: Cash | Amount: GHS 200.00 | Fee: GHS 0.00 | Total: GHS 200.00
+Method: GCB Bank Transfer | Amount: GHS 200.00 | Fee: GHS 3.50 | Total: GHS 203.50
+Total Fees: GHS 10.50
+Error: Phone number must be 10 digits starting with 0.
+```
+
 ### Question 4 (Abstraction)
 
 ## Answers to each question
@@ -89,5 +98,9 @@ Stack trace:
 The `final` keyword locks a method's behavior so that no child class can rewrite or replace it.
 
 ### Question 3: Polymorphism
+
+The `checkout()` function gives different results for different objects because they all use the `PaymentMethod` interface which has different instances of the `getName()` and `getFee()` methods for different objects.
+
+To add another payment method type, its class must be created with it's implementation of the `getName()` and `getFee()` methods.
 
 ### Question 4: Abstraction
