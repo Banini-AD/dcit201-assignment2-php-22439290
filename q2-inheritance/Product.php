@@ -1,0 +1,49 @@
+<?php
+/* 
+
+Name: Banini Augustine Mawuli Davordzie
+Student Id: 22439290
+Question 2
+
+*/
+
+declare(strict_types=1);
+
+class Product
+{
+    public function __construct(
+        protected string $name,
+        protected float $price,
+        private string $sku
+    ) {
+        if ($price < 0) {
+            throw new InvalidArgumentException('Price cannot be negative.');
+        }
+    }
+
+    final public function getSku(): string
+    {
+        return $this->sku;
+    }
+
+    final public function getPrice(): float
+    {
+        return $this->price;
+    }
+
+    final public function getSummary(): string
+    {
+        $formattedPrice = number_format($this->price, 2);
+        return "{$this->name} ({$this->sku}) - GHS {$formattedPrice}";
+    }
+
+    final public function applyDiscount(float $percent): void
+    {
+        if ($percent < 0 || $percent > 100) {
+            throw new InvalidArgumentException('Discount must be between 0 and 100.');
+        }
+
+        $discountAmount = $this->price * ($percent / 100);
+        $this->price = round($this->price - $discountAmount, 2);
+    }
+}
