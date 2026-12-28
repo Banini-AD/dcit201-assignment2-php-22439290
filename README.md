@@ -79,6 +79,25 @@ Error: Phone number must be 10 digits starting with 0.
 
 ### Question 4 (Abstraction)
 
+```text
+Student,Subject,Score
+Abena,Mathematics,92
+Kofi,Physics,85
+Efua,Computer Science,96
+Total records: 3 | Generated on 2026-12-28
+Saved to: output/student_scores.csv
+
+# Student Scores
+
+| Student | Subject | Score |
+| --- | --- | --- |
+| Abena | Mathematics | 92 |
+| Kofi | Physics | 85 |
+| Efua | Computer Science | 96 |
+Total records: 3 | Generated on 2026-12-28
+Saved to: output/student_scores.md
+```
+
 ## Answers to each question
 
 ### Question 1: Encapsulation
@@ -104,3 +123,7 @@ The `checkout()` function gives different results for different objects because 
 To add another payment method type, its class must be created with it's implementation of the `getName()` and `getFee()` methods.
 
 ### Question 4: Abstraction
+
+`export()` is final to keep child classes from overriding it, guaranteeing that every report format follows the exact same structural sequence and includes a record count and timestamp.
+
+`formatHeader()` and `formatRow()` are `abstract` because the parent class (`ReportExporter`) cannot know how a specific format structures its syntax. Marking them `abstract` forces every subclasses to supply its own formatting rules.
