@@ -8,6 +8,8 @@ Question 3
 */
 declare(strict_types=1);
 
+require_once 'PaymentMethod.php';
+
 class MobileMoney implements PaymentMethod
 {
     public function __construct(
