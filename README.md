@@ -26,6 +26,27 @@ Repository Link: [Code on Github](https://github.com/Banini-AD/dcit201-assignmen
 
 ### Question 1 (Encapsulation)
 
+```text
+ID: 10987654
+Name: Chris
+
+bool(true)
+bool(true)
+bool(true)
+bool(false)
+bool(false)
+bool(false)
+
+Average: 73
+DCIT 201 Grade: A
+DCIT 203 Grade: B
+MATH 101 Grade: N/A
+
+Error: Name cannot be empty.
+Error: Cannot access private property StudentRecord::$scores
+Error: Cannot modify readonly property StudentRecord::$studentId
+```
+
 ### Question 2 (Inheritance)
 
 ### Question 3 (Polymorphism)
@@ -35,6 +56,8 @@ Repository Link: [Code on Github](https://github.com/Banini-AD/dcit201-assignmen
 ## Answers to each question
 
 ### Question 1: Encapsulation
+
+`private` hides a property completely from the outside world, while `readonly` makes a property visible to read, but locks it from being changed after it is first set.
 
 ### Question 2: Inheritance
 
