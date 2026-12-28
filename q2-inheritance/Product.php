@@ -31,7 +31,7 @@ class Product
         return $this->price;
     }
 
-    final public function getSummary(): string
+    public function getSummary(): string
     {
         $formattedPrice = number_format($this->price, 2);
         return "{$this->name} ({$this->sku}) - GHS {$formattedPrice}";
